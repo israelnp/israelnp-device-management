@@ -10,4 +10,5 @@ public class DeviceManagementApplication {
 		SpringApplication.run(DeviceManagementApplication.class, args);
 	}
 
+
 }
